@@ -4,7 +4,7 @@
 
 This repo was forked from [https://git.fminus.co/prplecake/devcontainer-features/](https://git.fminus.co/prplecake/devcontainer-features/) since the user prplecake seems to no longer be on GitHub.
 
-This replaces the feature at `ghcr.io/prplecake/devcontainer-features/dart-sass:1` with `ghcr.io/Eraph/devcontainer-features/dart-sass:1`, but is otherwise identical in functionality.
+This replaces the feature at `ghcr.io/prplecake/devcontainer-features/dart-sass:1` with `ghcr.io/eraph/devcontainer-features/dart-sass:1`, but is otherwise identical in functionality.
 
 ## Features
 
